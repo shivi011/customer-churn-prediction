@@ -1,0 +1,31 @@
+Customer Churn Prediction - Model Performance Metrics
+
+--------------------------------------------------
+Baseline Model (Logistic Regression)
+--------------------------------------------------
+Accuracy: 0.79
+Recall (Churn): 0.52
+Precision (Churn): 0.62
+
+--------------------------------------------------
+Improved Model (Logistic Regression with Class Weight)
+--------------------------------------------------
+Accuracy: 0.73
+Recall (Churn): 0.79
+Precision (Churn): 0.50
+ROC-AUC Score: 0.83
+
+--------------------------------------------------
+Threshold Tuned Model (Threshold = 0.3)
+--------------------------------------------------
+Accuracy: 0.64
+Recall (Churn): 0.91
+Precision (Churn): 0.42
+
+--------------------------------------------------
+Key Observations
+--------------------------------------------------
+- Recall improved significantly from 52% → 79% → 91%
+- Accuracy decreased as recall increased (expected trade-off)
+- Model optimized for business impact by prioritizing churn detection
+- ROC-AUC score of 0.83 indicates strong model performance
